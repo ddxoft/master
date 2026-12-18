@@ -12,4 +12,8 @@ DD lets Windows applications control a virtual keyboard, mouse, and joystick.
 - 请仅在获得授权的环境中使用 DD，并遵守适用法律。  
   Use DD only in environments where you have permission to do so, and follow applicable laws.
 
-[官方网站 / Official website](https://www.ddxoft.com/)
+## 联系方式 / Contact
+
+- Discord：`ddxoft`
+- Telegram：[@ddxoft](https://t.me/ddxoft)
+- [官方网站 / Official website](https://www.ddxoft.com/)
