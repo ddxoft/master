@@ -1,4 +1,4 @@
-# DD
+# DDXoft
 
 DD 是一款 Windows 虚拟输入工具，可通过程序控制虚拟键盘、鼠标和游戏杆。  
 DD lets Windows applications control a virtual keyboard, mouse, and joystick.
@@ -13,6 +13,9 @@ DD lets Windows applications control a virtual keyboard, mouse, and joystick.
   Use DD only in environments where you have permission to do so, and follow applicable laws.
 
 ## 联系方式 / Contact
+
+如需功能定制或技术支持，请联系作者。  
+For custom development or technical support, please contact the author.
 
 - Discord：`ddxoft`
 - Telegram：[@ddxoft](https://t.me/ddxoft)
