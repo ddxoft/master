@@ -1,27 +1,15 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+# DD
 
-</head>
+DD 是一款 Windows 虚拟输入工具，可通过程序控制虚拟键盘、鼠标和游戏杆。  
+DD lets Windows applications control a virtual keyboard, mouse, and joystick.
 
-<body>
-<p>DD 虚拟鼠标 &amp; 虚拟键盘<br />
-  DD Virtual Mouse &amp; Virtual Keyboard<br />
-  <p>DD is the best, bar none.<br />
+## 使用说明 / Usage
 
-</p>
+- 免费版在加载时需要联网验证。  
+  The free version requires an internet connection for authentication when it loads.
+- 调用方式请参考示例代码。  
+  See the sample code for usage examples.
+- 请仅在获得授权的环境中使用 DD，并遵守适用法律。  
+  Use DD only in environments where you have permission to do so, and follow applicable laws.
 
-<p>the free version will be authenticated online when loading<br />
-<p>Need the anti-cheat version? Contact me directly...<br />
-
-<p>Discord: ddxoft<br />
-<p>Telegram: https://t.me/ddxoft<br />
-<p>QQ群: 774347892 <br />
-<p>PayPal. me/cnwz<br />
-<p><br />
-<p>Usage: Refer to the example<br />
-
-
-</body>
-</html>
+[官方网站 / Official website](https://www.ddxoft.com/)
